@@ -1,0 +1,2 @@
+# Lumora uses ONLY the Python 3 standard library (zero external packages required).
+# Minimum supported version: Python 3.10+

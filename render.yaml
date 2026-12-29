@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: lumora
+    runtime: python
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: LUMORA_SECURE_COOKIE
+        value: "true"
+      - key: LUMORA_DATA_DIR
+        value: /var/data
+    disk:
+      name: lumora-data
+      mountPath: /var/data
+      sizeGB: 1
